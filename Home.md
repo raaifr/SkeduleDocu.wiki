@@ -1,0 +1,23 @@
+# Introduction
+Welcome to the user guide for the Day Planner appp - Skedule.
+
+This app is a comprehensive tool that aims to help you manage your daily life and maintain a healthy routine. It is an all-in-one solution that offers a range of features to help you stay on top of your responsibilities, including prayer and recital recording, to-do list creation and expense tracking, food and water intake recording, medication recording and assignment tracking.
+
+If you have ADHD, you may find it challenging to keep track of your daily routine, including remembering to take your medication, staying hydrated, completing assignments, and managing your finances. This app is designed to simplify these tasks and provide a way for you to manage your daily life with ease.
+Overall, this app is designed to help you maintain a healthy routine and stay on top of your daily responsibilities, making it easier for you to live a stress-free life. We hope this user guide helps you get the most out of this app and simplifies your daily routine.
+
+# Purpsose 
+The purpose of this user documentation is to provide comprehensive guidance and support to users of the Skedule mobile app, enabling them to effectively utilize its diverse range of features. Skedule is a powerful productivity tool designed to enhance users' daily lives by seamlessly managing their schedules, tasks, expenses, prayers and recital recordings, meals and medication records, as well as assignment reminders. This documentation aims to empower users with the knowledge and understanding necessary to navigate and leverage the applications capabilities.
+
+With this user documentation, we aim to empower Skedule app users to optimize their time management, boost productivity, enhance religious practices, maintain financial awareness, and stay organized in their daily lives. By providing step-by-step instructions, tips, and best practices, this documentation will help users unlock the full potential of Skedule and streamline their routines effectively.
+
+# FAQ
+[How do I signup?](https://github.com/raaifr)
+
+# Contents
+[How do I signup?](https://github.com/raaifr)
+[How do I signup?](https://github.com/raaifr)
+[How do I signup?](https://github.com/raaifr)
+[How do I signup?](https://github.com/raaifr)
+[How do I signup?](https://github.com/raaifr)
+
