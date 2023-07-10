@@ -12,12 +12,22 @@ The purpose of this user documentation is to provide comprehensive guidance and 
 With this user documentation, we aim to empower Skedule app users to optimize their time management, boost productivity, enhance religious practices, maintain financial awareness, and stay organized in their daily lives. By providing step-by-step instructions, tips, and best practices, this documentation will help users unlock the full potential of Skedule and streamline their routines effectively.
 
 # FAQ
-[How do I signup?](https://github.com/raaifr)
+
+- [How do I signup?](https://github.com/raaifr)
 
 # Contents
-[How do I signup?](https://github.com/raaifr)
-[How do I signup?](https://github.com/raaifr)
-[How do I signup?](https://github.com/raaifr)
-[How do I signup?](https://github.com/raaifr)
-[How do I signup?](https://github.com/raaifr)
 
+* [Creating an Account](https://github.com/raaifr)
+* [Biometrics Authentication](https://github.com/raaifr)
+* [Home Page](https://github.com/raaifr)
+* [Daily Page](https://github.com/raaifr)
+* [Schedule](https://github.com/raaifr)
+* [Prayers](https://github.com/raaifr)
+* [Todo](https://github.com/raaifr)
+* [Expenses](https://github.com/raaifr)
+* [Food](https://github.com/raaifr)
+* [Studies](https://github.com/raaifr)
+* [Medicine](https://github.com/raaifr)
+* [Water Intake](https://github.com/raaifr)
+* [Calendar page](https://github.com/raaifr)
+* [Settings](https://github.com/raaifr)
