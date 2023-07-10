@@ -28,10 +28,18 @@ When enabled, this will be the default mode of authentication in every subsequen
 
 # FAQ
 
+### First time login shows me a loading page and it just keeps loading. Nothing happens.
+ 
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/c0f66334-4ea7-452c-8097-ca04ba0a2ae2" width="160">
+ 
+This is a known Bug we are working on. Simply close the application, clear it from the recent app list and restart the application. This will resolve this issue.
+
+
 ### I Have enabled Biometrics authentication, but it says Authentication failed when application starts.
   
-<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/0d7d0822-0059-4d44-9f5f-abe50fddfa52" width="200">
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/0d7d0822-0059-4d44-9f5f-abe50fddfa52" width="160">
 
 This is due to the device not being setup properly for biometrics authentication. The following needs to be setup for biometrics authentication to work properly on the device.
 1. Have a Screen Lock Setup (PIN, Pattern or Password)
 2. Have a Fingerprint Recorded on your device.
+
