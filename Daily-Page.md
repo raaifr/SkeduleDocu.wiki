@@ -32,6 +32,5 @@ To record any item, for any date users can either go to [Calendar Page](link to 
 &nbsp;<br>
 &nbsp;<br>
 
-Footnotes
-=========
+**Footnotes**
 1. <span id="f1"></span> A future Enabled category means users can select a future date on the calendar and add items to that date for that category.[⏎](#a1)
