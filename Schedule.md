@@ -104,4 +104,26 @@ To remove an existing schedule item, press and hold the desired schedule item. T
 > All delete operations across the application is permanant and irreversable. Deleted items are irrecoverable and this operation is not undoable.
 &nbsp;<br>
 
+&nbsp;<br>
+# 2.A FAQ
 
+### I cant see the add button when i scroll down
+ 
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/1de7b48b-a9c2-40d3-824b-5d8cb6f6a194" width="160">
+ 
+This is normal behavior across the application where there are floating buttons. To prevent the button from obstructing any item or descriptions or text, the button will move out of view when you start scrolling down the page. Simply scroll a little bit up the page and the button should come back into view. (Make a small, short swipe up motion on the screen as if you are going to scroll up)
+
+
+### My task description is out of the box or is not visible
+  
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/29c3fd6c-b49a-471c-b5ea-e5d6aa9c5930" width="160">
+
+This is caused due to insufficient space available for the description. By default, slot height is set to a single line description. When descriptions are longer than a single line, you can manually increase the slot height by pinching on the screen to zoom in and out which will adjust the slot height.
+
+> <picture>
+>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/note.svg">
+>   <img alt="Note" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/note.svg">
+> </picture><br>
+>
+> This action is not actually zooming in the screen. It is just adjusting the slot height in proportion to the pinch ratio similar to how a zoom would work!
+&nbsp;<br>
