@@ -1,0 +1,8 @@
+* [Introduction](https://github.com/raaifr/SkeduleDocu/wiki)
+* [Registration](https://github.com/raaifr/SkeduleDocu/wiki/Registration)
+* [Authentication](https://github.com/raaifr/SkeduleDocu/wiki/Authentication)
+     * [Email](https://github.com/raaifr/SkeduleDocu/wiki/Authentication#email-and-password)
+     * [Biometrics](https://github.com/raaifr/SkeduleDocu/wiki/Authentication#biometric-authentication)
+* [Home Page](https://github.com/raaifr/SkeduleDocu/wiki/Home-Page)
+* [Daily Page](https://github.com/raaifr/SkeduleDocu/wiki/Daily-Page)
+* [Schedule](https://github.com/raaifr/SkeduleDocu/wiki/Schedule)
