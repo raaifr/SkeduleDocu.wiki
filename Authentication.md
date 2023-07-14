@@ -1,4 +1,4 @@
-# 2.1 Email and Password
+# Email and Password
 
 This is the default mode of authentication after registration. Users who already have a registered account can directly login using the email address and the password they provided. 
   
@@ -14,7 +14,7 @@ If the credentials the user entered are incorrect the appropriate error will be 
   
 
 
-# 2.2 Biometric Authentication
+# Biometric Authentication
 
 Biometric authentication is easy and fast to use. Users will not have to remember or type in password or PINs. Instead just have to scan your biometric feature, such as your finger or face, and you can access your app. This makes it more difficult for unauthorized users to access your app or data.
 
@@ -32,7 +32,7 @@ When enabled, this will be the default mode of authentication in every subsequen
 > We do not store or access your biometrics data stored in the device. Biometrics authentication is mediated by your device and not our application. We just simply request the device to authenticate via the preferred biometrics method and the device will inform the application whether or not the presented biometrics matches with the ones stored in the biometrics module of the device.
 &nbsp;<br>
 
-# 2.A FAQ
+# FAQ
 
 ### First time login shows me a loading page and it just keeps loading. Nothing happens.
  
