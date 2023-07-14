@@ -1,4 +1,4 @@
-#Creating an Account
+# Creating an Account
 
 New users will have to register before they can use the application. Unfortunately, there is no guest or trail option at this time. Registration consists of the following fields.
  
@@ -28,7 +28,7 @@ If the entered details do not meet the requirements, relevant errors will be dis
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/b1efac8a-b299-4b8c-b1dc-b44d17d4066c" width="350">
 
  
-#Post Registration
+# Post Registration
 
 After a successful registration, you will be required to login using the email and password you provided. 
 
