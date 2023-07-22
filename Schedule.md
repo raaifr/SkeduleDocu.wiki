@@ -26,7 +26,7 @@ To add a new schedule item, select the desired time slot and press the floating 
 
 A title is a must and required for the schedule item to be saved. However the user can choose to either give the schedule item a description or leave the description field blank. A maximum of 255 characters including blank spaces are allowed in the description field.
 
-Repeating task will reveal additional option to select the frequency of the repetition. This will save the task as a repeating task and will continue to be repeated on the frequency selected. For example, if a Task is saved to be repeated every Monday, each Monday the task will be added to the selected time slot on the schedule and will reflect in the Calendar summary as well as home page if settings allow. Any repeating task across the application behaves in a similar manner.
+Checking the repeating task will reveal additional option to select the frequency of the repetition. This will save the task as a repeating task and will continue to be repeated on the frequency selected. For example, if a task is saved to be repeated every Monday, each Monday the task will be added to the selected time slot on the schedule and will reflect in the Calendar summary as well as home page if settings allow. Any repeating task across the application behaves in a similar manner.
 
 All day event signifies whether the event would last the entire day and currently is only saved for future use and user reference. No indication is shown for an all-day event in the schedule page for this release.
 
