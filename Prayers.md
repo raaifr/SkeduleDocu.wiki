@@ -44,3 +44,54 @@ This issue will be fixed in the future and documentation updated accordingly. In
 &nbsp;<br>
 
 **Recited Quran?:** If the user has recited Quran after the prayers, they can tick this field and input the start and end pages of recitation in the respective fields. This will be displayed in the prayers page next to that prayer as a card decoration for future reference.
+
+
+&nbsp;<br>
+> <picture>
+>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/warning.svg">
+>   <img alt="Warning" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/warning.svg">
+> </picture><br>
+>
+> Users must click the tick &nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/5859b056-0d2b-48f1-b844-f1928d10f3e7" width="16">&nbsp; icon located at the top right corner of any add/edit page to save any item. Clicking the back button or any other navigation means will NOT save the item.
+&nbsp;<br>
+
+
+&nbsp;<br>
+# Edit Prayer
+
+To edit a prayer item, press and hold any prayer in the prayers page until the edit, delete icons appear on the prayer item card and Edit Prayer displayed on top of the page. Tap the Pencil icon [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/3a5e953f-918d-4fbc-8b00-707553ad7c98" width="16">&nbsp;] adjacent to the desired item which will navigate the user to the Edit Prayer page.
+
+<div>
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/89f991c5-5888-4827-aadc-1bd5281ea34e" width="350">
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/da335b24-a31b-4a99-a6c2-21e250ebd514" width="350">
+</div>
+
+&nbsp;<br>
+Editing a prayer does not allow the name of the prayer to be edited. All other feilds are applicable as defined in [Add Prayer](https://github.com/raaifr/SkeduleDocu/wiki/Prayers/#add-prayer)
+
+&nbsp;<br>
+> <picture>
+>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/warning.svg">
+>   <img alt="Warning" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/warning.svg">
+> </picture><br>
+>
+> Users must click the tick &nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/5859b056-0d2b-48f1-b844-f1928d10f3e7" width="16">&nbsp; icon located at the top right corner of any add/edit page to save any item. Clicking the back button or any other navigation means will NOT save the item.
+&nbsp;<br>
+
+&nbsp;<br>
+# Delete Prayer
+To remove an existing prayer item, press and hold any prayer in the prayers page until the edit, delete icons appear on the prayer item card and Edit Prayer displayed on top of the page. Press the Trash can Icon [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/6304a246-db76-4224-9c25-29bb1129232a" width="16">&nbsp;] corresponding to the item to be deleted. The application will then prompt the user with a confirmation dialog for the operation. Check the “I am aware this action cannot be undone” box and users will be allowed to delete the selected item. Application will not continue with the delete operation unless this checkbox has been checked by the user.
+
+<div>
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/6d4c835c-d549-4892-9842-7678ddc536d2" width="350">
+<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/00c61728-2d46-4510-9d12-0c353043cb2a" width="350">
+</div>
+
+&nbsp;<br>
+> <picture>
+>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/danger.svg">
+>   <img alt="Danger" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/danger.svg">
+> </picture><br>
+>
+> All delete operations across the application is permanent and irreversible. Deleted items are irrecoverable and this operation is not undoable.
+&nbsp;<br>
