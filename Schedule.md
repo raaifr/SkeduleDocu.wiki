@@ -87,7 +87,7 @@ Unchecking the Repeating task on any day of the same entry will stop the repetit
 
 &nbsp;<br>
 # Delete Schedule Item
-To remove an existing schedule item, press and hold the desired schedule item. The application will then prompt the user with a conformation dialog for the operation. Check the “I am aware this action cannot be undone” box and users will be allowed to proceed with the delete operation. Application will not continue with the delete operation unless this warning has been acknowledged and the checkbox checked by the user.
+To remove an existing schedule item, press and hold the desired schedule item. The application will then prompt the user with a confirmation dialog for the operation. Check the “I am aware this action cannot be undone” box and users will be allowed to proceed with the delete operation. Application will not continue with the delete operation unless this warning has been acknowledged and the checkbox checked by the user.
 
 &nbsp;<br>
 <div>
