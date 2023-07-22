@@ -1,4 +1,4 @@
-The day planner module allows users to plan their daily schedule by hour. Items will be displayed in relation to the hour it was scheduled at the time of addition as well as the [Day Planner Range](link to setting day planner range) value set by the user in the settings page.
+The day planner module allows users to plan their daily schedule by hour. Items will be displayed in relation to the hour it was scheduled at the time of addition as well as the [Day Planner Range] value set by the user in the settings page.
 
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/df7412a0-a8b6-4d31-9b2f-83d7a0b46369" width="350">
 
@@ -18,7 +18,7 @@ The day planner module allows users to plan their daily schedule by hour. Items 
 
 # Add Schedule Item
 
-To add a new schedule item, select the desired time slot and press the floating plus button on the bottom right corner of the screen. This will navigate to the add schedule item screen.  Alternatively, users can click on the time text on top of the Add Schedule Item page if they want to add the time to an alternative time slot than the previously selected slot or if a more precise time selection is desired (i.e 9:30) This will prompt the user to select their desired time and the subsequent save action will add the item to the latter selected time slot.
+To add a new schedule item, select the desired time slot and press the floating plus button on the bottom right corner of the screen. This will navigate to the add schedule item screen.  Alternatively, users can click on the time text on top of the Add Schedule Item page if they want to add the time to an alternative time slot than the previously selected slot or if a more precise time selection is desired (i.e., 9:30) This will prompt the user to select their desired time and the subsequent save action will add the item to the latter selected time slot.
 
 &nbsp;<br>
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/c1ea4cb0-84ec-4c6a-a51b-b907bf007265" width="350">
@@ -101,13 +101,13 @@ To remove an existing schedule item, press and hold the desired schedule item. T
 >   <img alt="Danger" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/danger.svg">
 > </picture><br>
 >
-> All delete operations across the application is permanant and irreversable. Deleted items are irrecoverable and this operation is not undoable.
+> All delete operations across the application is permanent and irreversible. Deleted items are irrecoverable and this operation is not undoable.
 &nbsp;<br>
 
 &nbsp;<br>
 # 2.A FAQ
 
-### I cant see the add button when i scroll down
+### I cant see the add button when I scroll down
  
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/1de7b48b-a9c2-40d3-824b-5d8cb6f6a194" width="160">
  
