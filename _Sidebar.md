@@ -1,4 +1,8 @@
 * [**Introduction**](https://github.com/raaifr/SkeduleDocu/wiki)
+     * [Quick Start](https://github.com/raaifr/SkeduleDocu/wiki#quick-start-guides)
+     * [Contents](https://github.com/raaifr/SkeduleDocu/wiki#contents)
+     * [FAQ](https://github.com/raaifr/SkeduleDocu/wiki#faq)
+
 * [**Registration**](https://github.com/raaifr/SkeduleDocu/wiki/Registration)
 * [**Authentication**](https://github.com/raaifr/SkeduleDocu/wiki/Authentication)
      * [Email](https://github.com/raaifr/SkeduleDocu/wiki/Authentication#email-and-password)
@@ -8,3 +12,4 @@
 * [**Schedule**](https://github.com/raaifr/SkeduleDocu/wiki/Schedule)
 * [**Prayers**](https://github.com/raaifr/SkeduleDocu/wiki/Prayers)
 * [**Todo Items**](https://github.com/raaifr/SkeduleDocu/wiki/Todo)
+* [**Assignments**](https://github.com/raaifr/SkeduleDocu/wiki/Assignments)
