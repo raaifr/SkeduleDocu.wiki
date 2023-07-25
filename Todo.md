@@ -92,7 +92,7 @@ To mark an item as completed, click the three dots [&nbsp;<img src="https://gith
 
 &nbsp;<br>
 # Edit Todo item
-To edit a todo item, click the three dots [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/6f082e27-8b98-4417-98e2-b7afe2a68a1b" width="16">&nbsp;] at the top right corner of the todo item card and tap edit item which will then navigate to edit todo item page. This option will not be available if the todo item is marked complete.
+To edit a todo item, click the three dots [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/6f082e27-8b98-4417-98e2-b7afe2a68a1b" width="16">&nbsp;] at the top right corner of the todo item card and click edit item which will then navigate to edit todo item page. This option will not be available if the todo item is marked complete.
 
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/bf4ea8b4-935d-455d-a2ed-c81a2576f346" width="350">
 &nbsp;<br>
@@ -137,7 +137,7 @@ Tags help the users manage todo tasks in a more effective way. Tags will allso p
 
 &nbsp;<br>
 # Delete Todo Item
-To delete a todo item, click the three dots [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/6f082e27-8b98-4417-98e2-b7afe2a68a1b" width="16">&nbsp;] at the top right corner of the todo item card and tap delete. The application will then prompt the user with a confirmation dialog for the operation. Check the “I am aware this action cannot be undone” box and users will be allowed to delete the selected item. Application will not continue with the delete operation unless this checkbox has been checked by the user.
+To delete a todo item, click the three dots [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/6f082e27-8b98-4417-98e2-b7afe2a68a1b" width="16">&nbsp;] at the top right corner of the todo item card and click delete. The application will then prompt the user with a confirmation dialog for the operation. Check the “I am aware this action cannot be undone” box and users will be allowed to delete the selected item. Application will not continue with the delete operation unless this checkbox has been checked by the user.
 
 <div>
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/848b040b-59b0-405b-978b-f124039a64cd" width="350">
