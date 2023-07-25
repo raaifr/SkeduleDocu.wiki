@@ -59,7 +59,7 @@ This issue will be fixed in the future and documentation updated accordingly. In
 &nbsp;<br>
 # Edit Prayer
 
-To edit a prayer item, press and hold any prayer in the prayers page until the edit, delete icons appear on the prayer item card and Edit Prayer displayed on top of the page. Tap the Pencil icon [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/3a5e953f-918d-4fbc-8b00-707553ad7c98" width="16">&nbsp;] adjacent to the desired item which will navigate the user to the Edit Prayer page.
+To edit a prayer item, press and hold any prayer in the prayers page until the edit, delete icons appear on the prayer item card and Edit Prayer displayed on top of the page. Click the Pencil icon [&nbsp;<img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/3a5e953f-918d-4fbc-8b00-707553ad7c98" width="16">&nbsp;] adjacent to the desired item which will navigate the user to the Edit Prayer page.
 
 <div>
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/89f991c5-5888-4827-aadc-1bd5281ea34e" width="350">
