@@ -20,18 +20,18 @@ In the meantime, please read through the documentation.
 
 * [Creating an Account](https://github.com/raaifr/SkeduleDocu/wiki/Registration)
 * [Authentication](https://github.com/raaifr/SkeduleDocu/wiki/Authentication)
-* [**Home Page**](https://github.com/raaifr/SkeduleDocu/wiki/Home-Page)
-* [**Daily Page**](https://github.com/raaifr/SkeduleDocu/wiki/Daily-Page)
-* [**Schedule**](https://github.com/raaifr/SkeduleDocu/wiki/Schedule)
-* [**Prayers**](https://github.com/raaifr/SkeduleDocu/wiki/Prayers)
-* [**Todo Items**](https://github.com/raaifr/SkeduleDocu/wiki/Todo)
-* [**Expenses**](https://github.com/raaifr/SkeduleDocu/wiki/Expenses)
-* [Food](TBD)
-* [**Studies**](https://github.com/raaifr/SkeduleDocu/wiki/Assignments)
-* [Medicine](TBD)
-* [Water Intake](TBD)
-* [Calendar page](TBD)
-* [Settings](TBD)
+* [Home Page](https://github.com/raaifr/SkeduleDocu/wiki/Home-Page)
+* [Daily Page](https://github.com/raaifr/SkeduleDocu/wiki/Daily-Page)
+* [Schedule](https://github.com/raaifr/SkeduleDocu/wiki/Schedule)
+* [Prayers](https://github.com/raaifr/SkeduleDocu/wiki/Prayers)
+* [Todo Items](https://github.com/raaifr/SkeduleDocu/wiki/Todo)
+* [Expenses](https://github.com/raaifr/SkeduleDocu/wiki/Expenses)
+* Food - TBD
+* [Studies](https://github.com/raaifr/SkeduleDocu/wiki/Assignments)
+* Medicine - TBD
+* Water Intake - TBD
+* Calendar page - TBD
+* Settings - TBD
 
 # FAQ
 
