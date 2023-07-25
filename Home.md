@@ -16,25 +16,27 @@ With this user documentation, we aim to empower Skedule app users to optimize th
 I am a one-man army doing all. Please be patient and video tutorials will be posted in due time for quick start and other such tips. Thanks. 
 In the meantime, please read through the documentation. 
 
+# Contents
+
+* [Creating an Account](https://github.com/raaifr/SkeduleDocu/wiki/Registration)
+* [Authentication](https://github.com/raaifr/SkeduleDocu/wiki/Authentication)
+* [**Home Page**](https://github.com/raaifr/SkeduleDocu/wiki/Home-Page)
+* [**Daily Page**](https://github.com/raaifr/SkeduleDocu/wiki/Daily-Page)
+* [**Schedule**](https://github.com/raaifr/SkeduleDocu/wiki/Schedule)
+* [**Prayers**](https://github.com/raaifr/SkeduleDocu/wiki/Prayers)
+* [**Todo Items**](https://github.com/raaifr/SkeduleDocu/wiki/Todo)
+* [**Expenses**](https://github.com/raaifr/SkeduleDocu/wiki/Expenses)
+* [Food](TBD)
+* [**Studies**](https://github.com/raaifr/SkeduleDocu/wiki/Assignments)
+* [Medicine](TBD)
+* [Water Intake](TBD)
+* [Calendar page](TBD)
+* [Settings](TBD)
+
 # FAQ
 
 - [How do I signup?](https://github.com/raaifr/SkeduleDocu/wiki/1.-Registration#11-creating-an-account)
-- [App shows loading page after loggin in and nothing seems to happen.](https://github.com/raaifr/SkeduleDocu/wiki/2.-Authentication#first-time-login-shows-me-a-loading-page-and-it-just-keeps-loading-nothing-happens)
+- [App shows loading page after logging in and nothing seems to happen.](https://github.com/raaifr/SkeduleDocu/wiki/2.-Authentication#first-time-login-shows-me-a-loading-page-and-it-just-keeps-loading-nothing-happens)
 - [Biometrics Authentication does not work](https://github.com/raaifr/SkeduleDocu/wiki/2.-Authentication#i-have-enabled-biometrics-authentication-but-it-says-authentication-failed-when-application-starts)
-
-# Contents
-
-* [Creating an Account](https://github.com/raaifr)
-* [Biometrics Authentication](https://github.com/raaifr)
-* [Home Page](https://github.com/raaifr)
-* [Daily Page](https://github.com/raaifr)
-* [Schedule](https://github.com/raaifr)
-* [Prayers](https://github.com/raaifr)
-* [Todo](https://github.com/raaifr)
-* [Expenses](https://github.com/raaifr)
-* [Food](https://github.com/raaifr)
-* [Studies](https://github.com/raaifr)
-* [Medicine](https://github.com/raaifr)
-* [Water Intake](https://github.com/raaifr)
-* [Calendar page](https://github.com/raaifr)
-* [Settings](https://github.com/raaifr)
+-[I cant see the circular plus button at the bottom right corner of the add pages](https://github.com/raaifr/SkeduleDocu/wiki/Schedule#i-cant-see-the-add-button-when-i-scroll-down)
+-[My task description is out of the box or is not visible](https://github.com/raaifr/SkeduleDocu/wiki/Schedule#my-task-description-is-out-of-the-box-or-is-not-visible)
