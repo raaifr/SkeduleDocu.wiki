@@ -36,7 +36,11 @@ In the meantime, please read through the documentation.
 # FAQ
 
 - [How do I signup?](https://github.com/raaifr/SkeduleDocu/wiki/1.-Registration#11-creating-an-account)
+
 - [App shows loading page after logging in and nothing seems to happen.](https://github.com/raaifr/SkeduleDocu/wiki/2.-Authentication#first-time-login-shows-me-a-loading-page-and-it-just-keeps-loading-nothing-happens)
+
 - [Biometrics Authentication does not work](https://github.com/raaifr/SkeduleDocu/wiki/2.-Authentication#i-have-enabled-biometrics-authentication-but-it-says-authentication-failed-when-application-starts)
--[I cant see the circular plus button at the bottom right corner of the add pages](https://github.com/raaifr/SkeduleDocu/wiki/Schedule#i-cant-see-the-add-button-when-i-scroll-down)
--[My task description is out of the box or is not visible](https://github.com/raaifr/SkeduleDocu/wiki/Schedule#my-task-description-is-out-of-the-box-or-is-not-visible)
+
+- [I cant see the circular plus button at the bottom right corner of the add pages](https://github.com/raaifr/SkeduleDocu/wiki/Schedule#i-cant-see-the-add-button-when-i-scroll-down)
+
+- [My task description is out of the box or is not visible](https://github.com/raaifr/SkeduleDocu/wiki/Schedule#my-task-description-is-out-of-the-box-or-is-not-visible)
