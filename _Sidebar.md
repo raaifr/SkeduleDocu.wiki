@@ -12,4 +12,5 @@
 * [**Schedule**](https://github.com/raaifr/SkeduleDocu/wiki/Schedule)
 * [**Prayers**](https://github.com/raaifr/SkeduleDocu/wiki/Prayers)
 * [**Todo Items**](https://github.com/raaifr/SkeduleDocu/wiki/Todo)
+* [**Expenses**](https://github.com/raaifr/SkeduleDocu/wiki/Expenses)
 * [**Assignments**](https://github.com/raaifr/SkeduleDocu/wiki/Assignments)
