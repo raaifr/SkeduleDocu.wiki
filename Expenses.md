@@ -1,5 +1,13 @@
 The expenses page presents a rudimentary expense tracker that will allow the user to track their daily expenses in multiple currencies. Total of the users expenditure is presented at the top of the page in tabs. Selecting each tab will change the total in respect to each tabs total type. For example, if the Daily tab is selected, the total will reflect the total for the current day. If the Weekly tab is selected, the total will be of the past week and so on. <br>
 The bar graph underneath the total value further divides the total expenditure in ratio into the three main categories of payment methods trackable in the application. The Dark green represents totals for cash payments total, Fiesta Blue represents card payments total and the lighter teal represents bank transfer total.
+&nbsp;<br>
+> <picture>
+>   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/note.svg">
+>   <img alt="Note" src="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/dark-theme/note.svg">
+> </picture><br>
+>
+> There is no provision for currency conversion between currencies in the current release. Therefore, in the total calcualtion, expenses are calculated for the default currency only. Other currency values are not included in any total values.
+&nbsp;<br>
 
 <img src="https://github.com/raaifr/SkeduleDocu/assets/76399197/7463856c-24d3-4b80-bc57-e65e5e305145" width="350">
 &nbsp;<br>
