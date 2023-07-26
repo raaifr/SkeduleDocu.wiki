@@ -1,5 +1,5 @@
 The expenses page presents a rudimentary expense tracker that will allow the user to track their daily expenses in multiple currencies. Total of the users expenditure is presented at the top of the page in tabs. Selecting each tab will change the total in respect to each tabs total type. For example, if the Daily tab is selected, the total will reflect the total for the current day. If the Weekly tab is selected, the total will be of the past week and so on. <br>
-The bar graph underneath the total value further divides the total expenditure in ratio into the three main categories of payment methods trackable in the application. The Dark green represents totals for cash payments total, Fiesta Blue represents card payments total and the lighter teal represents bank transfer total.
+The bar graph underneath the total value further divides the total expenditure in ratio into the three main categories of payment methods trackable in the application. The Dark green represents totals for cash payments total, Fiesta Blue represents card payments total and the lighter teal represents bank transfer total. Currency selection for total values will be soon available in the near future.
 &nbsp;<br>
 > <picture>
 >   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mqxx/GitHub-Markdown/main/blockquotes/badge/light-theme/note.svg">
